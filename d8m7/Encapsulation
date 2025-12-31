@@ -1,0 +1,20 @@
+encapsulation is the process that binding of related data and behaviour in single unit.
+
+*objectives:
+data security.
+hiding data.
+
+*we have to declare constructor as private or not?
+yes, but when we declare private constructor then we can't create object outside the class.
+
+*use of private keyword?
+for hide data variable from outside access.
+
+*scope of protected?
+accessible in same package.
+accessible in subclass.
+
+*private :> in same class only
+*default :> in same package only.
+*protected :>in same package and outside package but it is derived class only.
+*public :> anywhere in project.

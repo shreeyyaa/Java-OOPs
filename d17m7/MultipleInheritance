@@ -1,0 +1,36 @@
+Why java don't support to multiple inheritance in case of classes?
+
+1)  Ambiguity issue [super() or msg()]
+2) Daimond problem.
+
+
+* how can we used multiple inheritance in java 
+
+
+super
+if 
+for 
+new
+abstract
+boolean
+break
+switch
+case
+class
+default
+do 
+while
+else
+extends
+implements
+final
+float
+int 
+long
+new
+protected
+private
+public
+static
+this
+void

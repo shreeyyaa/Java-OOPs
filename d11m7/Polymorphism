@@ -1,0 +1,31 @@
+Performing same class task with using different form.
+
+*OBJECTIVE
+code readability.
+
+---------------------------------------------
+*COMPILE TIME POLY.
+-Binding a data at compile time.
+
+*RUN TIME POLY
+-Binding a data at run time.
+
+-------------------------------------------
+*METHOD OVERLOADING
+-Same class same method
+-same method name.
+-method signature different.
+
+*METHOD OVERRIDING
+-Classes are different.
+-method signature exactly same.
+-scope should be same upgrade.	
+
+--------------------------------------------
+# java don't support operator overloading.
+# don't support call by reference.
+
+
+
+
+
